@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI PhishGuard | Avengers Security Protocol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <span class="shield-icon">🛡️</span>
+            <h1>AI PhishGuard</h1>
+        </div>
+        <p class="tagline">Avengers-Level AI Cyber Defense System</p>
+        <div class="version">S.H.I.E.L.D Protocol v2.0</div>
+    </header>
+
+    <main class="main-content">
+
+        <!-- INPUT -->
+        <section class="input-section">
+            <h2>Threat Analysis Console</h2>
+            <p class="instruction">
+                Paste suspicious message or URL to scan with Stark-grade AI:
+            </p>
+ 
+            <textarea id="inputText" rows="6" placeholder="Example: URGENT! Your account is compromised. Verify now!"></textarea>
+
+
+            <div class="button-group">
+                <button id="analyzeBtn" class="btn btn-primary">
+                    🔍 Scan Threat
+                </button>
+                <button id="clearBtn" class="btn btn-secondary">
+                    🗑️ Reset Console
+                </button>
+            </div>
+
+            <div class="examples">
+                <p class="examples-title">🧪 Avengers Test Simulations</p>
+                <button class="example-btn" data-example="phishing-text">Phishing Email</button>
+                <button class="example-btn" data-example="safe-text">Safe Email</button>
+                <button class="example-btn" data-example="phishing-url">Phishing URL</button>
+                <button class="example-btn" data-example="safe-url">Safe URL</button>
+            </div>
+        </section>
+
+        <!-- LOADING -->
+       <div id="loadingIndicator" class="loading" style="display:none;">
+    <div class="arc-reactor"></div>
+    <p>Avengers AI scanning threat vectors...</p>
+</div>
+
+
+        <!-- RESULTS -->
+        <section id="resultsSection" class="results-section" style="display:none;">
+            <h2>Threat Assessment Report</h2>
+
+            <div id="inputTypeBadge" class="input-type-badge"></div>
+
+            <div id="verdictCard" class="verdict-card">
+                <div class="verdict-header">
+                    <span id="verdictIcon" class="verdict-icon"></span>
+                    <span id="verdictText" class="verdict-text"></span>
+                </div>
+
+                <div class="risk-score">
+                    <p class="risk-label">Threat Level</p>
+                    <div class="risk-bar-container">
+                        <div id="riskBar" class="risk-bar"></div>
+                    </div>
+                    <p id="riskPercentage" class="risk-percentage"></p>
+                </div>
+            </div>
+
+            <div class="explanation-card">
+                <h3>📋 Tactical Summary</h3>
+                <p id="explanationText"></p>
+            </div>
+
+            <div id="reasonsCard" class="reasons-card" style="display:none;">
+                <h3>🔍 Enemy Weakness Analysis</h3>
+                <div id="reasonsList" class="reasons-list"></div>
+            </div>
+
+            <div id="featuresCard" class="features-card" style="display:none;">
+                <h3>⚠️ Suspicious Signals Detected</h3>
+                <ul id="featuresList"></ul>
+            </div>
+
+            <div id="safetyCard" class="safety-card">
+                <h3>💡 Defense Recommendations</h3>
+                <ul id="safetyList"></ul>
+            </div>
+
+            <div class="confidence-card">
+                <p>AI Confidence: <strong id="confidenceText"></strong></p>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <section class="stats-section">
+            <h2>S.H.I.E.L.D Global Stats</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p class="stat-value" id="totalScans">0</p>
+                    <p class="stat-label">Total Scans</p>
+                </div>
+                <div class="radar">
+    <div class="radar-sweep"></div>
+</div>
+
+                <div class="stat-card">
+                    <p class="stat-value" id="phishingDetected">0</p>
+                    <p class="stat-label">Threats Neutralized</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-value" id="safeMessages">0</p>
+                    <p class="stat-label">Safe Communications</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INFO -->
+        <section class="info-section">
+            <h2>🦸 Avengers Security Stack</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">🤖</div>
+                    <h3>Stark AI Engine</h3>
+                    <p>Advanced ML ensemble trained on real-world cyber threats</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🌐</div>
+                    <h3>Domain Intelligence</h3>
+                    <p>Detects spoofed domains and fake identities</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⚡</div>
+                    <h3>Real-Time Defense</h3>
+                    <p>Instant risk scoring with visual threat indicators</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🛡️</div>
+                    <h3>User Protection</h3>
+                    <p>Actionable steps to stay secure online</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>🛡️ Avengers Initiative | AI PhishGuard</p>
+        <p class="footer-note">“We Protect the Internet.”</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

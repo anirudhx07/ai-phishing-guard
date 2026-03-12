@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+    font-family: "Consolas", "Segoe UI", monospace;
+}
+
+body {
+    height: 100vh;
+    background: radial-gradient(circle at top, #0f2027, #000);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e0f7fa;
+}
+
+.container {
+    width: 900px;
+    height: 520px;
+    display: flex;
+    background: #0b0f14;
+    box-shadow: 0 0 40px rgba(0, 255, 200, 0.2);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.left-panel {
+    width: 50%;
+    position: relative;
+}
+
+.cyber-left {
+    background: linear-gradient(180deg, #001f24, #003b44);
+    border-right: 1px solid #00ffc6;
+}
+
+.overlay {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.overlay h1 {
+    color: #00ffc6;
+    letter-spacing: 2px;
+}
+
+.overlay p {
+    opacity: 0.9;
+}
+
+.tag {
+    display: block;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #80ffff;
+}
+
+.footer {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    color: #7fffd4;
+}
+
+.right-panel {
+    width: 50%;
+    padding: 60px 50px;
+    background: #0f151c;
+}
+
+h2 {
+    color: #00ffc6;
+}
+
+h4 {
+    color: #7fffd4;
+    letter-spacing: 1px;
+}
+
+label {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #2a3f44;
+    margin-bottom: 20px;
+    outline: none;
+    color: #e0f7fa;
+}
+
+input::placeholder {
+    color: #5f8f8f;
+}
+
+input:focus {
+    border-bottom-color: #00ffc6;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #00ffc6, #00bfa5);
+    color: #000;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    filter: brightness(1.1);
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.options a {
+    color: #00ffc6;
+    text-decoration: none;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+/* Cyber checkbox styling */
+.remember input[type="checkbox"] {
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border: 2px solid #00ffc6;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+}
+
+.remember input[type="checkbox"]:checked {
+    background: #00ffc6;
+}
+
+.remember input[type="checkbox"]:checked::after {
+    content: "✔";
+    position: absolute;
+    top: -2px;
+    left: 1px;
+    font-size: 12px;
+    color: #000;
+}
+
+.remember span {
+    color: #e0f7fa;
+    line-height: 1;
+}
+
+.create {
+    text-align: center;
+    margin-top: 15px;
+    color: #00ffc6;
+    cursor: pointer;
+    font-size: 13px;
+}

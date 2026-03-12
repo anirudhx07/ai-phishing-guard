@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register | AI PhishGuard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left-panel cyber-left">
+        <div class="overlay">
+            <h1>NEW OPERATOR</h1>
+            <p>Secure Registration Portal</p>
+            <span class="tag">Encrypted • Monitored • Protected</span>
+        </div>
+        <div class="footer">© ai-phishguard.sec</div>
+    </div>
+
+    <div class="right-panel">
+        <h2>Create Secure Identity</h2>
+
+        <form onsubmit="signup(event)">
+            <label>Email Address</label>
+            <input id="email" type="email" placeholder="user@secure.net" required>
+
+            <label>Password</label>
+            <input id="password" type="password" placeholder="Strong password required" required>
+
+            <button type="submit">REGISTER & ENCRYPT</button>
+            <p class="create" onclick="goLogin()">⬅ Back to Secure Login</p>
+        </form>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Login | AI PhishGuard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left-panel cyber-left">
+        <div class="overlay">
+            <h1>AI PHISHGUARD</h1>
+            <p>Secure Access Gateway</p>
+            <span class="tag">Threat Detection • Zero Trust • AI Defense</span>
+        </div>
+        <div class="footer">© ai-phishguard.sec</div>
+    </div>
+
+    <div class="right-panel">
+        <h4>SECURE LOGIN</h4>
+        <h2>Authentication Required</h2>
+
+        <form onsubmit="login(event)">
+            <label>Email / Operator ID</label>
+            <input id="email" type="email" placeholder="operator@secure.net" required>
+
+            <label>Password</label>
+            <input id="password" type="password" placeholder="••••••••" required>
+
+           <div class="options">
+    <label class="remember">
+        <input type="checkbox">
+        <span style="text-decoration-color: rgb(3, 224, 236);">Remember Device</span>
+    </label>
+    <a href="#">Reset Credentials</a>
+</div>
+
+
+            <button type="submit">AUTHORIZE ACCESS</button>
+            <p class="create" onclick="goSignup()">➕ Create Secure Account</p>
+        </form>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
