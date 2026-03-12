@@ -4,8 +4,6 @@ AI-Powered Phishing Detection System
 
 AI-PhishGuard is an intelligent phishing detection system that combines machine learning models with rule-based security signals to detect malicious URLs, messages, and social-engineering attempts. Unlike traditional signature-based tools, this system performs multi-layered analysis to assess phishing risk in real time.
 
-This project was developed as part of Hackcentric (GDG GLA University).
-
 📂 Project Structure
 Hackcentric_v2/
 │
@@ -138,10 +136,3 @@ Real-time threat intelligence integration
 Model retraining pipeline
 
 Advanced UI dashboards
-
-👨‍💻 Author
-Team: NEXUS FORGE
-
-📜 License
-
-This project is created for educational and hackathon purposes.
